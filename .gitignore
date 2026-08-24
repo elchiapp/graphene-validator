@@ -2,4 +2,6 @@ __pycache__
 .vscode
 .venv
 .pytest_cache
+.coverage
+coverage.xml
 graphene_validator.egg-info/
